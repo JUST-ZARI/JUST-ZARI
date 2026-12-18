@@ -1,5 +1,5 @@
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=180&section=header&text=WELCOME+TO+MY+PROFILE&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Data+Analyst+%7C+Data+Scientist+%7C+Machine+Learning+Enthusiast&descAlignY=58&descColor=67e8f9&animation=fadeIn"/>
+  <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=220&section=header&text=ZARIAN%20ACHIENG&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20DATA%20SCIENTIST%20%7C%20MACHINE%20LEARNING%20ENTHUSIAST&descAlignY=58&descSize=15&descColor=67e8f9&animation=fadeIn" />
 </p>
 
 # Hi there, I'm Zarian Achieng 👋
