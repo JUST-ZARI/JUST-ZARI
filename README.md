@@ -4,7 +4,7 @@
 
 # Hi there, I'm Zarian Achieng 👋
 
-I'm an aspiring **Data Analyst and Data Scientist** passionate about turning data into meaningful insights and building intelligent solutions that solve real-world problems. I enjoy working with data to uncover patterns, build predictive models, and create impactful data-driven solutions.
+I'm a **Data Analyst and Data Scientist** passionate about turning data into meaningful insights and building intelligent solutions that solve real-world problems. I enjoy working with data to uncover patterns, build predictive models, and create impactful data-driven solutions.
 
 - 🔭 **Current Focus:** Business Intelligence, Data Analytics and Predictive Analytics.
 - 🌱 **Exploring:** Data Visualization, Machine Learning and AI.
