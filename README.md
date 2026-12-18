@@ -6,9 +6,9 @@
 
 I'm an aspiring **Data Analyst and Data Scientist** passionate about turning data into meaningful insights and building intelligent solutions that solve real-world problems. I enjoy working with data to uncover patterns, build predictive models, and create impactful data-driven solutions.
 
-- 🔭 **Current Focus:** Building end-to-end data science projects, machine learning models, and interactive dashboards.
-- 🌱 **Learning & Exploration:** Data Analysis, Data Science, Machine Learning, Predictive Analytics, and Business Intelligence.
-- ⚡ **Core Interests:** Data Analytics, Machine Learning, Artificial Intelligence, Business Intelligence, Predictive Modeling, and Data Visualization.
+- 🔭 **Current Focus:** Business Intelligence, Data Analytics and Predictive Analytics.
+- 🌱 **Exploring:** Data Visualization, Machine Learning and AI.
+- ⚡ **Core Interests:**Solving real-world problems through data, technology and innovation.
 
 ---
 
